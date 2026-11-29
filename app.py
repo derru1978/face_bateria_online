@@ -303,3 +303,5 @@ Indica necessidade de intervenções específicas (como programas estruturados d
             st.success("Respostas salvas no Google Sheets com sucesso!")
         else:
             st.warning(f"⚠️ Não foi possível salvar no Google Sheets: {msg}")
+            streamlit run app.py
+            
